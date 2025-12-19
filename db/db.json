@@ -1,0 +1,187 @@
+{
+	"goods": [{
+		"id": 0,
+		"title": "Good girl Gone Bad By Kilian",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F101-1.jpg",
+		"hoverImg": "",
+		"category": "Женский парфюм"
+	}, {
+		"id": 1,
+		"title": "j'Adore in joy Christian Dior",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F102-2.jpg",
+		"hoverImg": "",
+		"category": "Женский парфюм"
+	}, {
+		"id": 2,
+		"title": "Parfums de Marly Delina",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F103-3.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 3,
+		"title": "Chance Eau Tendre Chanel",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F104-4.jpg",
+		"hoverImg": "/img/F104-4.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 4,
+		"title": "MEMO French Leather",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F105-5.jpg",
+		"hoverImg": "/img/F105-5.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 5,
+		"title": "TOM FORD Soleli Blanc",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F106-6.jpg",
+		"hoverImg": "/img/F106-6.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 6,
+		"title": "YVES SAINT LAURENT Libre",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F107-7.jpg",
+		"hoverImg": "/img/F107-7.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 7,
+		"title": "TOM FORD Lost Cherry",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F108-8.jpg",
+		"hoverImg": "/img/F108-8.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 8,
+		"title": "DOLCE & GABBANA The Only One 2",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F109-9.jpg",
+		"hoverImg": "/img/F109-9.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 9,
+		"title": "VILHELM PARFUMERIE Mango Skin",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F110-10.jpg",
+		"hoverImg": "/img/F110-10.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 10,
+		"title": "YVES SAINT LAURENT Black Opium",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F111-11.jpg",
+		"hoverImg": "/img/F111-11.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 11,
+		"title": "LANCOME Idole",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F112-12.jpg",
+		"hoverImg": "/img/F112-12.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 12,
+		"title": "Givenchy L'Inderdit Eau de Parfum",
+		"price": 2360,
+		"sale": true,
+		"img": "/img/F113-13.jpg",
+		"hoverImg": "/img/F113-13.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 13,
+		"title": "Laurent Mazzone Parfums Sensual Orchid",
+		"price": 2360,
+		"sale": false,
+		"img": "/img/F114-14.jpg",
+		"hoverImg": "/img/F114-14.jpg",
+		"category": "Женский парфюм"
+	}, {
+		"id": 14,
+		"title": "Коврик для мыши Orico MPA9040",
+		"price": 2360,
+		"sale": true,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1026748248.jpg",
+		"hoverImg": "https://cdn1.ozone.ru/multimedia/c400/1026748250.jpg",
+		"category": "Периферия для ПК"
+	}, {
+		"id": 15,
+		"title": "Коврик для мыши Trust GXT 760 Glide RGB",
+		"price": 2360,
+		"sale": false,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1025053907.jpg",
+		"category": "Периферия для ПК"
+	}, {
+		"id": 16,
+		"title": "Метро: Исход",
+		"price": 2360,
+		"sale": true,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1026951535.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 17,
+		"title": "Darksiders III. Коллекционное издание",
+		"price": 2360,
+		"sale": false,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1023840682.jpg",
+		"hoverImg": "https://cdn1.ozone.ru/multimedia/c400/1023849642.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 18,
+		"title": "Mortal Kombat X",
+		"price": 2360,
+		"sale": false,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1011627377.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 19,
+		"title": "Microsoft Windows 10 Home (32/64-bit)",
+		"price": 2360,
+		"sale": false,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1013975751.jpg",
+		"hoverImg": "https://cdn1.ozone.ru/multimedia/c400/1013975799.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 20,
+		"title": "1С:Предприятие 8.3. Версия для обучения программированию",
+		"price": 2360,
+		"sale": true,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1015773076.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 21,
+		"title": "ABBYY FotoTranslate",
+		"price": 2360,
+		"sale": false,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1001559725.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 22,
+		"title": "Destiny (Xbox 360)",
+		"price": 723,
+		"sale": true,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1021419099.jpg",
+		"category": "Игры и софт"
+	}, {
+		"id": 23,
+		"title": "Игра Onrush (PS4 Sony)",
+		"price": 2360,
+		"sale": true,
+		"img": "https://cdn1.ozone.ru/multimedia/c400/1023547851.jpg",
+		"category": "Игры и софт"
+	}]
+}
